@@ -1,0 +1,92 @@
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.responsive-container {
+  display: flex;
+  min-height: 80vh;
+  width: 90vw;
+  font-family: 'Roboto';
+}
+
+.counter-container {
+  background-color: #ffc533;
+  width: 50%;
+}
+
+.heading-container {
+  background-color: #ffbf1f;
+  width: 100%;
+  padding: 40px;
+}
+
+.counter-container-heading {
+  color: #334155;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.character-container {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.no-user-input-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 50%;
+}
+
+.no-user-inputs-img {
+  width: 300px;
+  margin-top: 40px;
+}
+
+.input-container {
+  background-color: #0f172a;
+  width: 50%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.heading {
+  color: #ffbf1f;
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.input-btn-container {
+  display: flex;
+  margin-top: 30px;
+}
+
+.input-el {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+}
+
+.add-btn {
+  background-color: #ffbf1f;
+  color: #1e293b;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #fbbf24;
+}

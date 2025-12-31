@@ -1,0 +1,13 @@
+.counter-item {
+  background-color: #ffc533;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.counter {
+  color: #1e293b;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
